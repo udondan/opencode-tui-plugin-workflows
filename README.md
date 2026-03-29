@@ -9,10 +9,7 @@ phase and workflow name while your agent is running.
 When the workflows MCP is active, the sidebar displays the current phase and
 workflow name, updating automatically whenever the agent calls a workflows tool:
 
-```
-Workflow
-sdd-greenfield: implement
-```
+![Plugin screenshot](docs/plugin.png)
 
 ## Requirements
 
