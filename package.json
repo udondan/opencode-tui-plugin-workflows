@@ -1,0 +1,21 @@
+{
+  "name": "opencode-tui-plugin-workflows",
+  "version": "1.0.0",
+  "description": "OpenCode TUI plugin that shows the current workflows MCP phase and workflow name in the sidebar",
+  "main": "workflows-phase.tsx",
+  "exports": {
+    "./tui": "./workflows-phase.tsx"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-tui-plugin",
+    "workflows"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*",
+    "@opentui/solid": "*",
+    "solid-js": "*"
+  }
+}
